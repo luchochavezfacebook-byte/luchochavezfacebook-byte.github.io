@@ -1,17 +1,17 @@
 {
-  "version_code": 3069,
-  "version_name": "1.4.37",
+  "version_code": 3070,
+  "version_name": "1.4.38",
   "update_available": true,
   "force_update": false,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v69-3069/TV-FULL-PRO-V69-ARM32.apk",
-      "sha256": "efe3a7d7a1b4cfa30f1df4641db44d90564106765fb3205e5eee6582c25be310"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v70-3070/TV-FULL-PRO-V70-ARM32.apk",
+      "sha256": "19bc4bff899d10c94281d7811d47b59967d9275072a1c15d222457420e84b2f4"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v69-3069/TV-FULL-PRO-V69-ARM64.apk",
-      "sha256": "57243b33b7882c366b69c9144657d53358ce68a2bfca481433820ae20b814271"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v70-3070/TV-FULL-PRO-V70-ARM64.apk",
+      "sha256": "22d125f93b931b72589767368f999f9ed26b6ac7151e28855ad008236f41f157"
     }
   },
-  "release_notes": "V69: nuevo inicio con eventos del día, agenda deportiva, recordatorios e íconos premium. Mejoras de catálogo y reproducción. Conserva listas, favoritos y Proveedor 2."
+  "release_notes": "V70: integración actualizada de películas y series Stremcore mediante WebView. Conserva listas, favoritos y Proveedor 2. El catálogo de episodios se completa de forma independiente."
 }
