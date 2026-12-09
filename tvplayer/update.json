@@ -1,17 +1,17 @@
 {
-  "version_code": 3070,
-  "version_name": "1.4.38",
+  "version_code": 3071,
+  "version_name": "1.4.39",
   "update_available": true,
   "force_update": false,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v70-3070/TV-FULL-PRO-V70-ARM32.apk",
-      "sha256": "19bc4bff899d10c94281d7811d47b59967d9275072a1c15d222457420e84b2f4"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v71-3071/TV-FULL-PRO-V71-ARM32.apk",
+      "sha256": "3c51f17247aca16cb4b0c04c9e9473337572e02a9eac82172601dd1a7eb83b16"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v70-3070/TV-FULL-PRO-V70-ARM64.apk",
-      "sha256": "22d125f93b931b72589767368f999f9ed26b6ac7151e28855ad008236f41f157"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v71-3071/TV-FULL-PRO-V71-ARM64.apk",
+      "sha256": "674811b0373841949a69567d67cda413e118a5a30802576469c082889910386f"
     }
   },
-  "release_notes": "V70: integración actualizada de películas y series Stremcore mediante WebView. Conserva listas, favoritos y Proveedor 2. El catálogo de episodios se completa de forma independiente."
+  "release_notes": "V71: recuperación LIVE de la fuente activa y recorrido de todos los respaldos válidos. Menú adaptado al proveedor. Conserva listas, favoritos, Proveedor 2 y películas y series."
 }
