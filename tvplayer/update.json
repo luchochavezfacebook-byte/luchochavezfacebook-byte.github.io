@@ -1,17 +1,17 @@
 {
-  "version_code": 3071,
-  "version_name": "1.4.39",
+  "version_code": 3072,
+  "version_name": "1.4.40",
   "update_available": true,
   "force_update": false,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v71-3071/TV-FULL-PRO-V71-ARM32.apk",
-      "sha256": "3c51f17247aca16cb4b0c04c9e9473337572e02a9eac82172601dd1a7eb83b16"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v72-3072/TV-FULL-PRO-V72-ARM32.apk",
+      "sha256": "dc6bf359154ea00010c31d7444c1cb3ad8f809f5594ccbb31298bc1c9b83f04a"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v71-3071/TV-FULL-PRO-V71-ARM64.apk",
-      "sha256": "674811b0373841949a69567d67cda413e118a5a30802576469c082889910386f"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v72-3072/TV-FULL-PRO-V72-ARM64.apk",
+      "sha256": "49c192e99904d9400b439b83be479f734e6f0bf7d39eb9418269a257e0e9d7e2"
     }
   },
-  "release_notes": "V71: recuperación LIVE de la fuente activa y recorrido de todos los respaldos válidos. Menú adaptado al proveedor. Conserva listas, favoritos, Proveedor 2 y películas y series."
+  "release_notes": "V72: Lista YT con verificación de directos y pantalla de espera con logo y nombre del canal. Conserva listas, favoritos, Proveedor 2, películas y series."
 }
