@@ -5,13 +5,13 @@
   "force_update": true,
   "apk_variants": {
     "arm32": {
-      "url": "https://raw.githubusercontent.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/main/releases/v75-3075/TV-FULL-PRO-V75-ARM32.apk",
-      "sha256": "88d83c0f5d6ff6cba9050c7e135fdf618116f1eb9cb5957a501fc5b5f3c1bac3"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v75-3075/TV-FULL-PRO-V75-ARM32.apk",
+      "sha256": "5a95e6c0768ea04085f4fffcbaa296215316f3adb6e679c0bd6bda795a65eab2"
     },
     "arm64": {
-      "url": "https://raw.githubusercontent.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/main/releases/v75-3075/TV-FULL-PRO-V75-ARM64.apk",
-      "sha256": "ee3c81da4181341b86095fc30c9257f3631f0d4c1294ea21ab5b4f355198fbc5"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v75-3075/TV-FULL-PRO-V75-ARM64.apk",
+      "sha256": "aec240edc3d210d05b53a3ee4ff5dab53e56fd7e13c3a0aa59af0a20b8e12650"
     }
   },
-  "release_notes": "V75: modo de alta demanda en canales del proveedor 2 (reintentos ante 403/429/5xx en picos de uso), bloqueo de anuncios en el reproductor de peliculas y series, diagnostico de StreamWish, mejoras de M3U y Xtream."
+  "release_notes": "V75: modo de alta demanda en canales del proveedor 2 (reintentos ante 403/429/5xx en picos de uso), bloqueo de anuncios en el reproductor de peliculas y series, diagnostico de StreamWish, mejoras de M3U y Xtream. Conserva listas, favoritos y proveedores."
 }
