@@ -1,17 +1,17 @@
 {
-  "version_code": 3074,
-  "version_name": "1.4.42",
+  "version_code": 3075,
+  "version_name": "1.4.43",
   "update_available": true,
   "force_update": true,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v74-3074/TV-FULL-PRO-V74-ARM32.apk",
-      "sha256": "2852012e9551b4d8ea7a61be4390f7a19aaa504c603ddb927f7783f6e9753023"
+      "url": "https://raw.githubusercontent.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/main/releases/v75-3075/TV-FULL-PRO-V75-ARM32.apk",
+      "sha256": "88d83c0f5d6ff6cba9050c7e135fdf618116f1eb9cb5957a501fc5b5f3c1bac3"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v74-3074/TV-FULL-PRO-V74-ARM64.apk",
-      "sha256": "be70f25bb86ba591fe5c0e653997625245c99abed16ecbd8bb5375fac30462fd"
+      "url": "https://raw.githubusercontent.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/main/releases/v75-3075/TV-FULL-PRO-V75-ARM64.apk",
+      "sha256": "ee3c81da4181341b86095fc30c9257f3631f0d4c1294ea21ab5b4f355198fbc5"
     }
   },
-  "release_notes": "V74: el servicio se corta y se reactiva solo según la fecha del panel; el inicio muestra los días de tu servicio; teclado de búsqueda más chico con letras y tecla 123; actualizaciones obligatorias. Conserva listas, favoritos y proveedores."
+  "release_notes": "V75: modo de alta demanda en canales del proveedor 2 (reintentos ante 403/429/5xx en picos de uso), bloqueo de anuncios en el reproductor de peliculas y series, diagnostico de StreamWish, mejoras de M3U y Xtream."
 }
