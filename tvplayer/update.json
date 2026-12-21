@@ -1,17 +1,17 @@
 {
-  "version_code": 3075,
-  "version_name": "1.4.43",
+  "version_code": 3076,
+  "version_name": "1.4.44",
   "update_available": true,
-  "force_update": true,
+  "force_update": false,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v75-3075/TV-FULL-PRO-V75-ARM32.apk",
-      "sha256": "5a95e6c0768ea04085f4fffcbaa296215316f3adb6e679c0bd6bda795a65eab2"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v76-3076/TV-FULL-PRO-V76-ARM32.apk",
+      "sha256": "38caa91f30cdfc8b9b601c8770dd7486a8c58183e57b8bc6a63f72c8ca08cb3d"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v75-3075/TV-FULL-PRO-V75-ARM64.apk",
-      "sha256": "aec240edc3d210d05b53a3ee4ff5dab53e56fd7e13c3a0aa59af0a20b8e12650"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v76-3076/TV-FULL-PRO-V76-ARM64.apk",
+      "sha256": "3e8988c7f0420626d9d09b6aae3abd4724b01229b38e674910a8704663f92ad7"
     }
   },
-  "release_notes": "V75: modo de alta demanda en canales del proveedor 2 (reintentos ante 403/429/5xx en picos de uso), bloqueo de anuncios en el reproductor de peliculas y series, diagnostico de StreamWish, mejoras de M3U y Xtream. Conserva listas, favoritos y proveedores."
+  "release_notes": "V76: tema navideño negro y rojo, nuevo logo y arranque animado con sonido, colores mas vivos con perfiles de imagen (Normal/Vivo/Intenso), boton Activar HDR (mantiene la maxima calidad) y encabezado profesional con reloj y fecha."
 }
