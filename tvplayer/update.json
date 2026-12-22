@@ -1,17 +1,17 @@
 {
-  "version_code": 3076,
-  "version_name": "1.4.44",
+  "version_code": 3079,
+  "version_name": "1.4.47",
   "update_available": true,
-  "force_update": false,
+  "force_update": true,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v76-3076/TV-FULL-PRO-V76-ARM32.apk",
-      "sha256": "38caa91f30cdfc8b9b601c8770dd7486a8c58183e57b8bc6a63f72c8ca08cb3d"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v79-3079-r2/TV-FULL-PRO-V79-ARM32.apk",
+      "sha256": "274d732bbecd7fa130982f693fd188a50bb112463605f13e6412b475f1745930"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v76-3076/TV-FULL-PRO-V76-ARM64.apk",
-      "sha256": "3e8988c7f0420626d9d09b6aae3abd4724b01229b38e674910a8704663f92ad7"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v79-3079-r2/TV-FULL-PRO-V79-ARM64.apk",
+      "sha256": "15abab781485e17942ca6a9793fbb31fb785bbc63e2a46a0478c096e0dcd42c8"
     }
   },
-  "release_notes": "V76: tema navideño negro y rojo, nuevo logo y arranque animado con sonido, colores mas vivos con perfiles de imagen (Normal/Vivo/Intenso), boton Activar HDR (mantiene la maxima calidad) y encabezado profesional con reloj y fecha."
+  "release_notes": "V79: TV en vivo con respaldo automatico de Lista Clasica, canales de Proveedor 2 unificados con categorias, Peliculas y Series dentro de Proveedor 2, boton Actualizar que renueva todo, equipos sin ClearKey sin cartel (usan el respaldo u ocultan el canal), usuario desactivado hasta el alta y mayor estabilidad."
 }
