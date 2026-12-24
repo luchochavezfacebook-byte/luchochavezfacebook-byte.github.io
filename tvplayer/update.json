@@ -1,17 +1,17 @@
 {
-  "version_code": 3079,
-  "version_name": "1.4.47",
+  "version_code": 3080,
+  "version_name": "1.4.48",
   "update_available": true,
   "force_update": true,
   "apk_variants": {
     "arm32": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v79-3079-r2/TV-FULL-PRO-V79-ARM32.apk",
-      "sha256": "274d732bbecd7fa130982f693fd188a50bb112463605f13e6412b475f1745930"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v80-3080/TV-FULL-PRO-V80-ARM32.apk",
+      "sha256": "49680646e105d0e6ccb7804f22f3d2dbc008076764be3e5a5043984973a0efab"
     },
     "arm64": {
-      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v79-3079-r2/TV-FULL-PRO-V79-ARM64.apk",
-      "sha256": "15abab781485e17942ca6a9793fbb31fb785bbc63e2a46a0478c096e0dcd42c8"
+      "url": "https://github.com/luchochavezfacebook-byte/luchochavezfacebook-byte.github.io/releases/download/v80-3080/TV-FULL-PRO-V80-ARM64.apk",
+      "sha256": "57832aeb1c25df93ca79ba8b63335f570f88bdc1da48224ae15d755b1f11105e"
     }
   },
-  "release_notes": "V79: TV en vivo con respaldo automatico de Lista Clasica, canales de Proveedor 2 unificados con categorias, Peliculas y Series dentro de Proveedor 2, boton Actualizar que renueva todo, equipos sin ClearKey sin cartel (usan el respaldo u ocultan el canal), usuario desactivado hasta el alta y mayor estabilidad."
+  "release_notes": "V80: corrige los canales que daban problema de conexion o no aparecian en televisores con Android 7 y 8, y suma mas senales de respaldo."
 }
